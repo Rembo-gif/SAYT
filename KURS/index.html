@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Mening Saytim</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-image: url('1.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            background-color: #770b0b;
+            width: 350px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .site-logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .card h1 {
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #ffffff;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .buttons-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .card button {
+            width: 100%;
+            background: linear-gradient(135deg, #ff8e8e, #000000);
+            color: rgb(255, 255, 255);
+            border: none;
+            padding: 15px 30px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .ikkinchi-btn {
+            background: linear-gradient(135deg, #ff8e8e, #000000) !important;
+        }
+
+        .card button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <img src="logo.png" alt="Sayt logosi" class="site-logo">
+        
+        <h1>Xush kelibsiz!</h1> 
+        <p id="matn">Tanlovingiz qaysi?</p>
+        
+        <div class="buttons-wrapper">
+            <button onclick="ozgartir1()">WIN_x32</button>
+            <button class="ikkinchi-btn" onclick="ozgartir2()">WIN_x64</button>
+        </div>
+    </div>
+
+    <script>
+        function ozgartir1() {
+            document.getElementById("matn").innerText = "Siz WIN_x32 ni tanladingiz.";
+        }
+
+        function ozgartir2() {
+            document.getElementById("matn").innerText = "Siz WIN_x64 ni tanladingiz.";
+        }
+    </script>
+</body>
+</html>
